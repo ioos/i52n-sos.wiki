@@ -8,9 +8,9 @@
 
 ## Potential Future Work
 * QARTOD/quality support
+* Performance improvements for large data sets
+* IOOS CSV output format
+* Allow users to set custom disclaimer message
 * IOOS m2.0 templates/SOS 2.0 support?
 * Trajectory/trajectory profile support
-* Performance improvements for large data sets
-* Allow users to set custom disclaimer message
-* IOOS CSV output format
 * Investigate netCDF storage functionality
