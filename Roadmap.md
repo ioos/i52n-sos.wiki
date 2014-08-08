@@ -7,9 +7,9 @@
 * Fix netCDF output format dimensional problems
 
 ## Potential Future Work
+* QARTOD/quality support
 * IOOS m2.0 templates/SOS 2.0 support?
 * Trajectory/trajectory profile support
-* QARTOD/quality support
 * Performance improvements for large data sets
 * Allow users to set custom disclaimer message
 * IOOS CSV output format
