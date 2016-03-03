@@ -1,16 +1,19 @@
 # Roadmap
 
-## Version 1.0.0 (August 2014)
+## Version 1.0.1 (March 2016)
+* Bug fix for height encoding
+* Support IOOS SOS 1.0 WSDD defined GetObs KVP bbox filter
 * Documentation/site improvements
-* Dependency hardening (don't use unstable SNAPSHOT dependencies)
-* Test compliance to IOOS m1.0 SOS response templates
-* Fix netCDF output format dimensional problems
+* Docker support
+
+## Version 1.1.0 (August 2016)
+* IOOS CSV output format
+* QARTOD/quality support
+
+## Future Work
+* IOOS m2.0 templates/SOS 2.0 support?
+* Performance improvements for large data sets
+* Trajectory/trajectory profile support
 
 ## Potential Future Work
-* QARTOD/quality support
-* Performance improvements for large data sets
-* IOOS CSV output format
-* Allow users to set custom disclaimer message
-* IOOS m2.0 templates/SOS 2.0 support?
-* Trajectory/trajectory profile support
 * Investigate netCDF storage functionality
