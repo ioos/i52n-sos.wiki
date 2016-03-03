@@ -11,7 +11,7 @@
 * QARTOD/quality support
 
 ## Future Work
-* IOOS m2.0 templates/SOS 2.0 support?
+* IOOS m2.0 templates/SOS 2.0 support
 * Performance improvements for large data sets
 * Trajectory/trajectory profile support
 
