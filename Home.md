@@ -11,6 +11,7 @@
 
 * IOOS CSV output format
 * QARTOD/quality support
+* Support GeoJSON GetObs response
 
 ## Future Work
 
