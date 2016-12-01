@@ -1,6 +1,6 @@
 # Roadmap
 
-## Version 1.2 (December 1 2016)
+## Version 1.2 (January 15 2017)
 
 * IOOS CSV output format
 * Implement UpdateSensorDescription operation to update SensorML for an existing procedure
